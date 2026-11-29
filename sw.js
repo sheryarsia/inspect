@@ -1,5 +1,5 @@
 /* Inspection. Built by Sheryar Khan. Network first; after 3 seconds or when offline, the cached copy, only if it is this exact page. */
-const C="lontl-inspection-0.6.3",H="39b1f14bf09c460fd243668f220fd0aac757a277d9c75043f5236b8889e2294f";
+const C="lontl-inspection-0.6.4",H="d7fbe95c7f95db78bbb6c2bad0a86897f78886775f0f26bd8891e9e69d4a674a";
 const hex=b=>Array.from(new Uint8Array(b),x=>(x<16?"0":"")+x.toString(16)).join("");
 const ok=b=>crypto.subtle.digest("SHA-256",b).then(d=>hex(d)===H);
 const page=b=>new Response(b,{headers:{"content-type":"text/html; charset=utf-8"}});
